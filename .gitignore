@@ -1,0 +1,21 @@
+# Python virtual environment
+venv/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Uploaded images
+backend/static/uploads/
+
+# Model files (large)
+*.pth
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
